@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Todo App</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(to right,#00c6ff,#0072ff);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:white;
+padding:20px;
+border-radius:15px;
+width:300px;
+}
+
+input{
+width:70%;
+padding:10px;
+}
+
+button{
+padding:10px;
+background:#0072ff;
+color:white;
+border:none;
+}
+
+li{
+margin-top:10px;
+background:#eee;
+padding:10px;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Todo List</h2>
+
+<input type="text" id="task">
+<button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+</div>
+
+<script>
+
+function addTask(){
+
+let task=document.getElementById("task").value;
+
+let li=document.createElement("li");
+
+li.innerHTML=task;
+
+document.getElementById("list").appendChild(li);
+
+document.getElementById("task").value="";
+
+}
+
+</script>
+
+</body>
+</html>
